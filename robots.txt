@@ -2,3 +2,4 @@ User-Agent: *
 Allow: /
 
 Sitemap: https://nikhilshinde.me/sitemap.xml
+Sitemap: https://nikhilshinde.me/blog/sitemap.xml

@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url>
+<loc>https://nikhilshinde.me/blog/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/0001-building-ls-in-go/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/0002-java-to-python-part-1/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/0003-java-to-python-part-2/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/0004-why-rust/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/ClaudeSetup/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/distrobox/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/docker/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/execution-models/</loc>
+</url>
+<url>
+<loc>https://nikhilshinde.me/blog/fermatLittleTheorem/</loc>
+</url>
+</urlset>
